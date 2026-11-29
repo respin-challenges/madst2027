@@ -761,7 +761,9 @@ table.matrix tr.is-row th .en, table.matrix th.is-col .code { color: var(--indig
 
 /* ---------- People ---------- */
 .people { list-style: none; padding: 0; display: grid; gap: 0 var(--s-6); grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr)); border-top: 1px solid var(--ink); }
-.people li { padding: var(--s-4) 0; border-bottom: 1px solid var(--rule-soft); }
+.people li { padding: var(--s-5) 0; border-bottom: 1px solid var(--rule-soft); }
+.people .p-photo { display: block; width: 7.5rem; height: 7.5rem; border-radius: 50%; object-fit: cover; margin-bottom: var(--s-3); background: var(--indigo-50); border: 1px solid var(--rule-soft); }
+.people .p-initials { display: flex; align-items: center; justify-content: center; font-size: var(--step-3); font-weight: 600; color: var(--indigo-700); }
 .people .p-name { font-weight: 600; font-size: var(--step-1); }
 .people .p-aff { color: var(--ink-2); font-size: 0.9375rem; }
 .people .p-role { font-size: var(--step--1); color: var(--indigo-700); margin-top: var(--s-1); }

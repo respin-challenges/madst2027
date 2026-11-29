@@ -669,7 +669,13 @@
     el.innerHTML = '<ul class="people">' + list.map(function (p) {
       var u = safeUrl(p.url);
       var name = u ? '<a href="' + esc(u) + '">' + esc(p.name) + '</a>' : esc(p.name);
-      return '<li><div class="p-name">' + name + '</div>' +
+      // Photo is decorative (alt=""): the name is written right below it.
+      var words = p.name.trim().split(/\s+/);
+      var initials = (words[0].charAt(0) + (words.length > 1 ? words[words.length - 1].charAt(0) : '')).toUpperCase();
+      var photo = p.photo
+        ? '<img class="p-photo" src="' + esc(p.photo) + '" width="160" height="160" alt="">'
+        : '<span class="p-photo p-initials" aria-hidden="true">' + esc(initials) + '</span>';
+      return '<li>' + photo + '<div class="p-name">' + name + '</div>' +
         (p.affiliation ? '<div class="p-aff">' + esc(p.affiliation) + '</div>' : '') +
         (p.role ? '<div class="p-role">' + esc(p.role) + '</div>' : '') + '</li>';
     }).join('') + '</ul>';
