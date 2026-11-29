@@ -28,15 +28,18 @@
     { code: 'mg', lang: 'mag', en: 'Magahi',        native: 'मगही' },
     { code: 'mt', lang: 'mai', en: 'Maithili',      native: 'मैथिली' },
     { code: 'mr', lang: 'mr',  en: 'Marathi',       native: 'मराठी' },
-    { code: 'te', lang: 'te',  en: 'Telugu',        native: 'తెలుగు' }
+    { code: 'te', lang: 'te',  en: 'Telugu',        native: 'తెలుగు' },
+    // English: a source and target language, but no original sentences
+    // (all English text is translated). NEED THESE DETAILS: confirm code 'en'.
+    { code: 'en', lang: 'en',  en: 'English',       native: 'English' }
   ];
   // Next-date highlight: the "Next date" strip on every page, the countdown
   // on the home page and the "Next" tag in timelines. Off until the dates
   // are final; set to true to turn all three back on.
   var SHOW_NEXT_DATE = false;
 
-  var DEV_PER_DIRECTION = 1800;   // proposal: 200 groups x 9 source languages
-  var TEST_PER_DIRECTION = 2700;  // proposal: 300 groups x 9 source languages
+  var DEV_PER_DIRECTION = 1800;   // proposal: 200 groups x 9 original (Indian) languages
+  var TEST_PER_DIRECTION = 2700;  // proposal: 300 groups x 9 original (Indian) languages
 
   var DAY = 86400000;
 
@@ -542,17 +545,18 @@
 
   function renderMatrix(el) {
     var idle = 'Point to or tab into a cell to see that direction. Use the arrow keys to move.';
+    var nDir = LANGS.length * (LANGS.length - 1);
     el.innerHTML =
       '<figure class="matrix-figure">' +
       '<div class="matrix-scroll"><table class="matrix' + (el.hasAttribute('data-animate') ? ' is-animating' : '') + '">' +
-      '<caption class="visually-hidden">The 72 evaluated translation directions. Rows are source languages, columns are target languages.</caption>' +
+      '<caption class="visually-hidden">The ' + nDir + ' evaluated translation directions. Rows are source languages, columns are target languages.</caption>' +
       buildMatrix({
         cell: function (src, tgt) {
           return { label: src.en + ' to ' + tgt.en };
         }
       }) + '</table></div>' +
       '<p class="matrix-readout" aria-live="polite">' + idle + '</p>' +
-      '<figcaption class="matrix-caption">All 72 directions among the nine languages are evaluated. Rows are source languages, columns are target languages.</figcaption>' +
+      '<figcaption class="matrix-caption">All ' + nDir + ' directions among the ten languages are evaluated. Rows are source languages, columns are target languages.</figcaption>' +
       '</figure>';
     var table = $('table.matrix', el);
     wireMatrix(table, $('.matrix-readout', el), function (s, t) { return directionText(s, t); }, idle);

@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Data | MADST Challenge</title>
-  <meta name="description" content="The MADST Challenge corpus: newly recorded read speech in nine Indian languages with human translations and human reference speech.">
+  <meta name="description" content="The MADST Challenge corpus: newly recorded read speech in nine Indian languages and English with human translations and human reference speech.">
   <!-- layout:head -->
   <link rel="icon" href="data:,">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -12,7 +12,7 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Latin:wdth,wght@75..125,400..700&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400..600;1,8..60,400&amp;display=swap">
   <!-- Indic-script fonts are added here automatically when SHOW_NATIVE is true in assets/js/site.js -->
   <link rel="stylesheet" href="assets/css/site.css?v=7af36606">
-  <script src="assets/js/site.js?v=1ba46108" defer></script>
+  <script src="assets/js/site.js?v=436fa0ce" defer></script>
   <!-- /layout:head -->
 </head>
 <body>
@@ -59,7 +59,7 @@
     <div class="page-head">
       <div class="wrap">
         <h1>Data</h1>
-        <p class="lede">New sentences in nine Indian languages, each translated by people into the other eight and read aloud. Every development and test sentence has human reference text and human reference speech in all nine languages.</p>
+        <p class="lede">New sentences composed in nine Indian languages, each translated by people into the other eight and into English. 8,700 sentence groups are recorded in all ten languages, so every development and test sentence has human reference text and human reference speech in every language.</p>
       </div>
     </div>
 
@@ -70,17 +70,19 @@
           <h2 id="overview">At a glance</h2>
           <dl class="facts">
             <dt>Languages</dt>
-            <dd>Nine: Bengali, Bhojpuri, Chhattisgarhi, Hindi, Kannada, Magahi, Maithili, Marathi and Telugu, giving 72 translation directions</dd>
+            <dd>Ten: Bengali, Bhojpuri, Chhattisgarhi, Hindi, Kannada, Magahi, Maithili, Marathi, Telugu and English, giving 90 translation directions</dd>
             <dt>Original sentences</dt>
-            <dd>About 20,500 unique sentences, between 2,000 and 3,000 per language, in standard dialects</dd>
+            <dd>About 20,500 unique sentences, between 2,000 and 3,000 per Indian language, in standard dialects. English has no original sentences; all English text is translated</dd>
             <dt>Splits</dt>
-            <dd>About 16,000 training, 1,800 development and 2,700 test sentences</dd>
+            <dd>About 16,000 training, 1,800 development and 2,700 test sentence groups</dd>
+            <dt>Recorded groups</dt>
+            <dd>8,700 of the 20,544 groups, recorded in all ten languages: 4,200 training, 1,800 development and 2,700 test. The remaining groups will be recorded and released in the future</dd>
             <dt>Human translations</dt>
-            <dd>About 164,000: every original sentence is translated into the other eight languages</dd>
+            <dd>About 185,000: every original sentence is translated into the other eight Indian languages and English</dd>
             <dt>Speakers</dt>
-            <dd>270, 30 per language, balanced by gender: 14 for training, 6 for development and 10 for test in each language</dd>
+            <dd>300, 30 per language, balanced by gender: 14 for training, 6 for development and 10 for test in each language</dd>
             <dt>Utterances</dt>
-            <dd>81,000 newly recorded read-speech utterances, 300 sentences per speaker</dd>
+            <dd>90,000 newly recorded read-speech utterances: 9,000 per language, 300 sentences per speaker</dd>
             <!-- NEED THESE DETAILS: total hours of speech. Restore this row when confirmed:
             <dt>Hours of speech</dt>
             <dd>...</dd>
@@ -91,37 +93,38 @@
         <section>
           <h2 id="construction">How the data is built</h2>
           <ol class="prose">
-            <li><strong>Original sentences.</strong> Each language contributes between 2,000 and 3,000 original sentences in its standard dialect, about 20,500 in total.</li>
-            <li><strong>Translation.</strong> People translate every original sentence into the other eight languages. An original and its eight translations form a <strong>sentence group</strong>: the same sentence in all nine languages.</li>
-            <li><strong>Recording.</strong> Speakers read the sentences aloud: 30 speakers per language, balanced by gender, 300 sentences each.</li>
+            <li><strong>Original sentences.</strong> Each of the nine Indian languages contributes between 2,000 and 3,000 original sentences in its standard dialect, about 20,500 in total. There are no original English sentences.</li>
+            <li><strong>Translation.</strong> People translate every original sentence into the other eight Indian languages and English. An original and its nine translations form a <strong>sentence group</strong>: the same sentence in all ten languages.</li>
             <li><strong>Splitting.</strong> Groups are divided into training, development and test sets. A group always stays in one split, so no sentence, in any language, appears in both training and test data. No speaker appears in more than one split.</li>
+            <li><strong>Recording.</strong> Each sentence group is a 10-way parallel group: the same sentence in all ten languages. Of the 20,544 groups, 8,700 are recorded in every language and released for this challenge: 4,200 for training, 1,800 for development and 2,700 for test. Each language has 30 speakers, balanced by gender, who read 300 sentences each. In the test set, 300 sentences per language are read twice, by one male and one female speaker; for each Indian language these are the 300 test sentences originally composed in it. Each language therefore has 9,000 recordings: 4,200 training, 1,800 development and 3,000 test. The remaining groups will also be recorded and released as open data in the future.</li>
           </ol>
         </section>
 
         <section>
           <h2 id="sentences">Sentences by language</h2>
           <div class="prose">
-            <p>Rows give the language a sentence was originally written in; columns give the language of the text. The shaded diagonal counts the originals, and every other cell counts their human translations. Because every original is translated into all eight other languages, each row has the same number in every column, and every language has text for every sentence group.</p>
+            <p>This table shows how many sentences were originally composed in each language. Native speakers composed sentences in each of the nine Indian languages, rather than translating everything from one pivot language such as English or Hindi. Translating from a single pivot can lose words that several Indian languages share. Composing in every language makes the data more diverse and captures more of each language&rsquo;s linguistic characteristics. It also allows analysis of how the source language affects translation.</p>
+            <p>Rows give the original language and columns the language of the text. The shaded diagonal counts the originals; every other cell counts their human translations. English has no original sentences, so it has a column but no row.</p>
           </div>
           <div class="table-scroll" tabindex="0" role="region" aria-label="Sentences by original language and text language">
             <table class="data matrix-table">
-              <caption>Number of sentences in the released data, by original language (rows) and text language (columns). Row total: the originals plus their eight translations. Column total: all sentences in that language.</caption>
+              <caption>Number of sentences in all 20,544 sentence groups, by original language (rows) and text language (columns). Row total: the originals plus their nine translations. Column total: all sentences in that language.</caption>
               <thead>
-                <tr><th scope="col">Original language</th><th scope="col" class="n">Bengali</th><th scope="col" class="n">Bhojpuri</th><th scope="col" class="n">Chhattisgarhi</th><th scope="col" class="n">Hindi</th><th scope="col" class="n">Kannada</th><th scope="col" class="n">Magahi</th><th scope="col" class="n">Maithili</th><th scope="col" class="n">Marathi</th><th scope="col" class="n">Telugu</th><th scope="col" class="n total">Total</th></tr>
+                <tr><th scope="col">Original language</th><th scope="col" class="n">Bengali</th><th scope="col" class="n">Bhojpuri</th><th scope="col" class="n">Chhattisgarhi</th><th scope="col" class="n">Hindi</th><th scope="col" class="n">Kannada</th><th scope="col" class="n">Magahi</th><th scope="col" class="n">Maithili</th><th scope="col" class="n">Marathi</th><th scope="col" class="n">Telugu</th><th scope="col" class="n">English</th><th scope="col" class="n total">Total</th></tr>
               </thead>
               <tbody>
-                <tr><th scope="row">Bengali</th><td class="n is-orig">3,000</td><td class="n">3,000</td><td class="n">3,000</td><td class="n">3,000</td><td class="n">3,000</td><td class="n">3,000</td><td class="n">3,000</td><td class="n">3,000</td><td class="n">3,000</td><td class="n total">27,000</td></tr>
-                <tr><th scope="row">Bhojpuri</th><td class="n">2,503</td><td class="n is-orig">2,503</td><td class="n">2,503</td><td class="n">2,503</td><td class="n">2,503</td><td class="n">2,503</td><td class="n">2,503</td><td class="n">2,503</td><td class="n">2,503</td><td class="n total">22,527</td></tr>
-                <tr><th scope="row">Chhattisgarhi</th><td class="n">2,001</td><td class="n">2,001</td><td class="n is-orig">2,001</td><td class="n">2,001</td><td class="n">2,001</td><td class="n">2,001</td><td class="n">2,001</td><td class="n">2,001</td><td class="n">2,001</td><td class="n total">18,009</td></tr>
-                <tr><th scope="row">Hindi</th><td class="n">2,998</td><td class="n">2,998</td><td class="n">2,998</td><td class="n is-orig">2,998</td><td class="n">2,998</td><td class="n">2,998</td><td class="n">2,998</td><td class="n">2,998</td><td class="n">2,998</td><td class="n total">26,982</td></tr>
-                <tr><th scope="row">Kannada</th><td class="n">2,003</td><td class="n">2,003</td><td class="n">2,003</td><td class="n">2,003</td><td class="n is-orig">2,003</td><td class="n">2,003</td><td class="n">2,003</td><td class="n">2,003</td><td class="n">2,003</td><td class="n total">18,027</td></tr>
-                <tr><th scope="row">Magahi</th><td class="n">2,002</td><td class="n">2,002</td><td class="n">2,002</td><td class="n">2,002</td><td class="n">2,002</td><td class="n is-orig">2,002</td><td class="n">2,002</td><td class="n">2,002</td><td class="n">2,002</td><td class="n total">18,018</td></tr>
-                <tr><th scope="row">Maithili</th><td class="n">2,035</td><td class="n">2,035</td><td class="n">2,035</td><td class="n">2,035</td><td class="n">2,035</td><td class="n">2,035</td><td class="n is-orig">2,035</td><td class="n">2,035</td><td class="n">2,035</td><td class="n total">18,315</td></tr>
-                <tr><th scope="row">Marathi</th><td class="n">2,001</td><td class="n">2,001</td><td class="n">2,001</td><td class="n">2,001</td><td class="n">2,001</td><td class="n">2,001</td><td class="n">2,001</td><td class="n is-orig">2,001</td><td class="n">2,001</td><td class="n total">18,009</td></tr>
-                <tr><th scope="row">Telugu</th><td class="n">2,001</td><td class="n">2,001</td><td class="n">2,001</td><td class="n">2,001</td><td class="n">2,001</td><td class="n">2,001</td><td class="n">2,001</td><td class="n">2,001</td><td class="n is-orig">2,001</td><td class="n total">18,009</td></tr>
+                <tr><th scope="row">Bengali</th><td class="n is-orig">3,000</td><td class="n">3,000</td><td class="n">3,000</td><td class="n">3,000</td><td class="n">3,000</td><td class="n">3,000</td><td class="n">3,000</td><td class="n">3,000</td><td class="n">3,000</td><td class="n">3,000</td><td class="n total">30,000</td></tr>
+                <tr><th scope="row">Bhojpuri</th><td class="n">2,503</td><td class="n is-orig">2,503</td><td class="n">2,503</td><td class="n">2,503</td><td class="n">2,503</td><td class="n">2,503</td><td class="n">2,503</td><td class="n">2,503</td><td class="n">2,503</td><td class="n">2,503</td><td class="n total">25,030</td></tr>
+                <tr><th scope="row">Chhattisgarhi</th><td class="n">2,001</td><td class="n">2,001</td><td class="n is-orig">2,001</td><td class="n">2,001</td><td class="n">2,001</td><td class="n">2,001</td><td class="n">2,001</td><td class="n">2,001</td><td class="n">2,001</td><td class="n">2,001</td><td class="n total">20,010</td></tr>
+                <tr><th scope="row">Hindi</th><td class="n">2,998</td><td class="n">2,998</td><td class="n">2,998</td><td class="n is-orig">2,998</td><td class="n">2,998</td><td class="n">2,998</td><td class="n">2,998</td><td class="n">2,998</td><td class="n">2,998</td><td class="n">2,998</td><td class="n total">29,980</td></tr>
+                <tr><th scope="row">Kannada</th><td class="n">2,003</td><td class="n">2,003</td><td class="n">2,003</td><td class="n">2,003</td><td class="n is-orig">2,003</td><td class="n">2,003</td><td class="n">2,003</td><td class="n">2,003</td><td class="n">2,003</td><td class="n">2,003</td><td class="n total">20,030</td></tr>
+                <tr><th scope="row">Magahi</th><td class="n">2,002</td><td class="n">2,002</td><td class="n">2,002</td><td class="n">2,002</td><td class="n">2,002</td><td class="n is-orig">2,002</td><td class="n">2,002</td><td class="n">2,002</td><td class="n">2,002</td><td class="n">2,002</td><td class="n total">20,020</td></tr>
+                <tr><th scope="row">Maithili</th><td class="n">2,035</td><td class="n">2,035</td><td class="n">2,035</td><td class="n">2,035</td><td class="n">2,035</td><td class="n">2,035</td><td class="n is-orig">2,035</td><td class="n">2,035</td><td class="n">2,035</td><td class="n">2,035</td><td class="n total">20,350</td></tr>
+                <tr><th scope="row">Marathi</th><td class="n">2,001</td><td class="n">2,001</td><td class="n">2,001</td><td class="n">2,001</td><td class="n">2,001</td><td class="n">2,001</td><td class="n">2,001</td><td class="n is-orig">2,001</td><td class="n">2,001</td><td class="n">2,001</td><td class="n total">20,010</td></tr>
+                <tr><th scope="row">Telugu</th><td class="n">2,001</td><td class="n">2,001</td><td class="n">2,001</td><td class="n">2,001</td><td class="n">2,001</td><td class="n">2,001</td><td class="n">2,001</td><td class="n">2,001</td><td class="n is-orig">2,001</td><td class="n">2,001</td><td class="n total">20,010</td></tr>
               </tbody>
               <tfoot>
-                <tr><th scope="row">Total</th><td class="n">20,544</td><td class="n">20,544</td><td class="n">20,544</td><td class="n">20,544</td><td class="n">20,544</td><td class="n">20,544</td><td class="n">20,544</td><td class="n">20,544</td><td class="n">20,544</td><td class="n total">184,896</td></tr>
+                <tr><th scope="row">Total</th><td class="n">20,544</td><td class="n">20,544</td><td class="n">20,544</td><td class="n">20,544</td><td class="n">20,544</td><td class="n">20,544</td><td class="n">20,544</td><td class="n">20,544</td><td class="n">20,544</td><td class="n">20,544</td><td class="n total">205,440</td></tr>
               </tfoot>
             </table>
           </div>
@@ -135,14 +138,12 @@
                 <tr><th scope="col">Split</th><th scope="col">Sentence groups</th><th scope="col">Speakers per language</th><th scope="col">Speech</th><th scope="col">References</th></tr>
               </thead>
               <tbody>
-                <tr><th scope="row">Training</th><td>About 16,000</td><td class="num">14</td><td>4,200 utterances per language, each paired with its translations</td><td>Released with references</td></tr>
-                <tr><th scope="row">Development</th><td>1,800 (200 per original language)</td><td class="num">6</td><td>Every group recorded in all nine languages</td><td>Released with reference text and speech</td></tr>
-                <tr><th scope="row">Test</th><td>2,700 (300 per original language)</td><td class="num">10</td><td>Every group recorded in all nine languages</td><td>Audio only; references withheld</td></tr>
+                <tr><th scope="row">Training</th><td>About 16,000 as text; 4,200 recorded</td><td class="num">14</td><td>4,200 utterances per language; the same 4,200 groups in all ten languages</td><td>Released with references</td></tr>
+                <tr><th scope="row">Development</th><td>1,800 (200 per original language)</td><td class="num">6</td><td>1,800 utterances per language; every group recorded in all ten languages</td><td>Released with reference text and speech</td></tr>
+                <tr><th scope="row">Test</th><td>2,700 (300 per original language)</td><td class="num">10</td><td>3,000 utterances per language; every group recorded in all ten languages, 300 of them by two speakers</td><td>Audio only; references withheld</td></tr>
               </tbody>
             </table>
           </div>
-          <!-- NEED THESE DETAILS: number of test utterances per language (10 speakers x 300 sentences = 3,000, but there are
-               2,700 test sentences). Shown as speakers only until confirmed. -->
 
           <h3 id="per-direction">In each direction</h3>
           <div class="prose">
@@ -150,10 +151,9 @@
             <ul>
               <li><strong>Development:</strong> 1,800 sentences, each with human reference text and human reference speech.</li>
               <li><strong>Test:</strong> 2,700 sentences, with references withheld until the challenge ends.</li>
-              <li><strong>Training:</strong> parallel text for all training groups. Many training groups are also recorded in several languages, giving real speech-to-speech pairs.</li>
+              <li><strong>Training:</strong> parallel text for about 16,000 groups, and 4,200 real speech-to-speech pairs, because the same 4,200 training groups are recorded in all ten languages.</li>
             </ul>
           </div>
-          <!-- NEED THESE DETAILS: training size per direction (number of real speech-to-speech pairs). -->
         </section>
 
         <section>
@@ -206,7 +206,7 @@
     <div class="wrap footer-grid">
       <div>
         <p class="footer-name">MADST Challenge</p>
-        <p>Multilingual any-direction speech translation across nine Indian languages.</p>
+        <p>Multilingual any-direction speech translation across nine Indian languages and English.</p>
         <p>A challenge at <a href="https://2027.ieeeasli.org/">ASLI 2027</a>, 29 November – 4 December 2027, Singapore.</p>
       </div>
       <div>
@@ -234,7 +234,7 @@
       </div>
     </div>
     <div class="wrap footer-base">
-      <span>Last updated <span data-last-updated>24 November 2026</span></span>
+      <span>Last updated <span data-last-updated>29 November 2026</span></span>
       <span>Paper deadlines are 23:59 Anywhere on Earth (AoE), as set by ASLI 2027.</span>
     </div>
   </footer>

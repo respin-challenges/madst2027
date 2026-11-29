@@ -133,7 +133,7 @@ function footer() {
     <div class="wrap footer-grid">
       <div>
         <p class="footer-name">${esc(site.name)}</p>
-        <p>Multilingual any-direction speech translation across nine Indian languages.</p>
+        <p>Multilingual any-direction speech translation across nine Indian languages and English.</p>
         <p>A challenge at <a href="${esc(site.host.url)}">${esc(site.host.name)}</a>, ${esc(site.host.dates)}, ${esc(site.host.city)}.</p>
       </div>
       <div>

@@ -3,6 +3,11 @@
   "organisers": [],
   "committee": [
     {
+      "name": "Sunayana Sitaram",
+      "affiliation": "Indian Institute of Science",
+      "photo": "assets/img/people/sunayana-sitaram.jpg"
+    },
+    {
       "name": "Hema A. Murthy",
       "affiliation": "Indian Institute of Technology Madras",
       "photo": "assets/img/people/hema-murthy.jpg"
@@ -11,11 +16,6 @@
       "name": "Shrikanth Narayanan",
       "affiliation": "University of Southern California",
       "photo": "assets/img/people/shrikanth-narayanan.jpg"
-    },
-    {
-      "name": "Sunayana Sitaram",
-      "affiliation": "Indian Institute of Science",
-      "photo": "assets/img/people/sunayana-sitaram.jpg"
     },
     {
       "name": "Prasanta Kumar Ghosh",

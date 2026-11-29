@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>The challenge | MADST Challenge</title>
-  <meta name="description" content="Motivation, languages, tasks and tracks of the MADST Challenge on multilingual any-direction speech translation across nine Indian languages.">
+  <meta name="description" content="Motivation, languages, tasks and tracks of the MADST Challenge on multilingual any-direction speech translation across nine Indian languages and English.">
   <!-- layout:head -->
   <link rel="icon" href="data:,">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -12,7 +12,7 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Latin:wdth,wght@75..125,400..700&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400..600;1,8..60,400&amp;display=swap">
   <!-- Indic-script fonts are added here automatically when SHOW_NATIVE is true in assets/js/site.js -->
   <link rel="stylesheet" href="assets/css/site.css?v=7af36606">
-  <script src="assets/js/site.js?v=1ba46108" defer></script>
+  <script src="assets/js/site.js?v=436fa0ce" defer></script>
   <!-- /layout:head -->
 </head>
 <body>
@@ -59,7 +59,7 @@
     <div class="page-head">
       <div class="wrap">
         <h1>The challenge</h1>
-        <p class="lede">How well can current models be adapted, with limited parallel data, to translate speech between any two of nine Indian languages, into text or directly into speech?</p>
+        <p class="lede">How well can current models be adapted, with limited parallel data, to translate speech between any two of ten languages, nine Indian languages and English, into text or directly into speech?</p>
       </div>
     </div>
 
@@ -85,7 +85,7 @@
         <section>
           <h2 id="languages">Languages and directions</h2>
           <div class="prose">
-            <p>Nine languages are included. Every ordered pair of different languages is a translation direction, giving 72 directions, and all of them are evaluated. Source and target language IDs are provided.</p>
+            <p>Ten languages are included: nine Indian languages and English. Every ordered pair of different languages is a translation direction, giving 90 directions, and all of them are evaluated. Source and target language IDs are provided.</p>
           </div>
           <div class="table-scroll" tabindex="0" role="region" aria-label="Languages">
             <table class="data">
@@ -101,14 +101,16 @@
                 <tr><th scope="row">Maithili</th><td>mt</td></tr>
                 <tr><th scope="row">Marathi</th><td>mr</td></tr>
                 <tr><th scope="row">Telugu</th><td>te</td></tr>
+                <tr><th scope="row">English</th><td>en</td></tr>
               </tbody>
             </table>
           </div>
           <!-- NEED THESE DETAILS: native-script names for each language (confirm spellings; Maithili in Devanagari and/or Tirhuta?).
                Removed until confirmed. Once confirmed, add a column here and set SHOW_NATIVE = true in assets/js/site.js. -->
-          <!-- NEED THESE DETAILS: which of the nine languages appear in existing speech translation benchmarks. No claim is shown
+          <!-- NEED THESE DETAILS: confirm the challenge code for English (en is shown).
+               NEED THESE DETAILS: which of the nine Indian languages appear in existing speech translation benchmarks. No claim is shown
                until the organisers confirm. Evidence collected so far: reference_docs/ASLI2027_benchmark_survey.txt. -->
-          <p class="small" style="margin-top:var(--s-4)">The <a href="index.html">home page</a> shows all 72 directions as a matrix.</p>
+          <p class="small" style="margin-top:var(--s-4)">The <a href="index.html">home page</a> shows all 90 directions as a matrix.</p>
           <!-- Note: the HTML lang attributes in assets/js/site.js keep standard language tags (bho, hne, mag, mai) for screen
                readers, because the challenge codes bh, ch, mg and mt are the ISO 639-1 codes of other languages. -->
         </section>
@@ -154,7 +156,7 @@
           <h2 id="outcomes">Expected outcomes</h2>
           <div class="prose">
             <ul>
-              <li>A public many-to-many benchmark with human reference text and speech in all 72 directions.</li>
+              <li>A public many-to-many benchmark with human reference text and speech in all 90 directions.</li>
               <!-- NEED THESE DETAILS: the proposal adds "that includes four languages absent from existing speech translation benchmarks".
                    Removed: Bhojpuri->Hindi is an IWSLT 2024-2026 shared-task pair. See reference_docs/ASLI2027_benchmark_survey.txt. -->
               <li>Evidence on cascade, end-to-end and speech-LLM approaches for languages with weak machine translation support.</li>
@@ -194,7 +196,7 @@
     <div class="wrap footer-grid">
       <div>
         <p class="footer-name">MADST Challenge</p>
-        <p>Multilingual any-direction speech translation across nine Indian languages.</p>
+        <p>Multilingual any-direction speech translation across nine Indian languages and English.</p>
         <p>A challenge at <a href="https://2027.ieeeasli.org/">ASLI 2027</a>, 29 November – 4 December 2027, Singapore.</p>
       </div>
       <div>
@@ -222,7 +224,7 @@
       </div>
     </div>
     <div class="wrap footer-base">
-      <span>Last updated <span data-last-updated>24 November 2026</span></span>
+      <span>Last updated <span data-last-updated>29 November 2026</span></span>
       <span>Paper deadlines are 23:59 Anywhere on Earth (AoE), as set by ASLI 2027.</span>
     </div>
   </footer>

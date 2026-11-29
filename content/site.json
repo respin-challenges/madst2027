@@ -1,9 +1,9 @@
 {
   "name": "MADST Challenge",
   "shortName": "MADST",
-  "fullName": "MADST: Multilingual Any-Direction Speech Translation Challenge across Nine Indian Languages",
-  "description": "Translate speech between any two of nine Indian languages, into text or directly into speech.",
-  "lastUpdated": "2026-11-24",
+  "fullName": "MADST: Multilingual Any-Direction Speech Translation Challenge across Nine Indian Languages and English",
+  "description": "Translate speech between any two of ten languages, nine Indian languages and English, into text or directly into speech.",
+  "lastUpdated": "2026-11-29",
   "host": {
     "name": "ASLI 2027",
     "fullName": "2027 IEEE International Conference on Audio, Speech, and Language Intelligence",
