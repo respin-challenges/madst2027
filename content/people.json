@@ -1,11 +1,16 @@
 {
-  "_help": "Each person: name, affiliation, photo (optional, a square image in assets/img/people/, about 320 x 320 px), url (optional), role (optional). Order here is the order on the site; the committee is listed alphabetically by surname. A person without a photo is shown with their initials. Leave a list empty to show 'to be announced'.",
+  "_help": "Each person: name, affiliation, photo (optional, a square image in assets/img/people/, about 320 x 320 px), url (optional), role (optional). Order here is the order on the site. A person without a photo is shown with their initials. Leave a list empty to show 'to be announced'.",
   "organisers": [],
   "committee": [
     {
       "name": "Sunayana Sitaram",
       "affiliation": "Indian Institute of Science",
       "photo": "assets/img/people/sunayana-sitaram.jpg"
+    },
+    {
+      "name": "S. Umesh",
+      "affiliation": "Indian Institute of Technology Madras",
+      "photo": "assets/img/people/s-umesh.jpg"
     },
     {
       "name": "Hema A. Murthy",
