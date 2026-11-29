@@ -3,6 +3,11 @@
   "organisers": [],
   "committee": [
     {
+      "name": "Prasanta Kumar Ghosh",
+      "affiliation": "Indian Institute of Science",
+      "photo": "assets/img/people/prasanta-kumar-ghosh.jpg"
+    },
+    {
       "name": "Hema A. Murthy",
       "affiliation": "Indian Institute of Technology Madras",
       "photo": "assets/img/people/hema-murthy.jpg"
