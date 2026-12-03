@@ -13,6 +13,11 @@
     },
     {
       "group": "The challenge",
+      "q": "Does English have original sentences?",
+      "a": "No. Every English sentence is a human translation of an Indian-language original. English is still both a source and a target language, because the English translations are recorded. Directions into or out of English have 300 scored test sentences instead of 600. See [scored test sentences](evaluation.html#scored)."
+    },
+    {
+      "group": "The challenge",
       "q": "What is the difference between the two tracks?",
       "a": "The **constrained track** allows only the challenge training set and a fixed list of public checkpoints announced at launch. The **open track** allows the challenge data plus any public corpora and any public model; proprietary APIs are allowed only if declared. See [tracks](challenge.html#tracks)."
     },
@@ -49,9 +54,19 @@
       "_NEED_THESE_DETAILS": "Format, length and deadline of the system description."
     },
     {
+      "group": "Evaluation",
+      "q": "Which test sentences are scored?",
+      "a": "For a direction X→Y: the 300 test sentences originally composed in X, and the 300 originally composed in Y as recorded in X. That is 600 sentences per direction, or 300 for directions into or out of English, which has no original sentences. See [scored test sentences](evaluation.html#scored)."
+    },
+    {
+      "group": "Evaluation",
+      "q": "When are the test references released?",
+      "a": "After the results are announced (5 June 2027, tentative). All 2,700 test groups are released, so they can be used for further analysis in challenge papers."
+    },
+    {
       "group": "Papers",
       "q": "Where are challenge papers published?",
-      "a": "Accepted challenge papers are presented in a dedicated session at [ASLI 2027](https://2027.ieeeasli.org/) in Singapore and published in IEEE Xplore as part of the ASLI 2027 Challenge & Demo Proceedings."
+      "a": "MADST has been proposed as a challenge at [ASLI 2027](https://2027.ieeeasli.org/); acceptance is expected to be announced on 17 December 2026. If it is accepted, challenge papers are presented in a dedicated session at ASLI 2027 in Singapore and published in IEEE Xplore as part of the ASLI 2027 Challenge & Demo Proceedings."
     },
     {
       "group": "Papers",

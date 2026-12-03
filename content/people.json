@@ -1,6 +1,32 @@
 {
-  "_help": "Each person: name, affiliation, photo (optional, a square image in assets/img/people/, about 320 x 320 px), url (optional), role (optional). Order here is the order on the site: the committee is alphabetical by surname, with Prasanta Kumar Ghosh last. A person without a photo is shown with their initials. Leave a list empty to show 'to be announced'.",
-  "organisers": [],
+  "_help": "Each person: name, affiliation, photo (optional, a square image in assets/img/people/, about 320 x 320 px), url (optional), role (optional). Order here is the order on the site: the committee is alphabetical by surname, with Prasanta Kumar Ghosh last; the organising team is alphabetical by surname. A person without a photo is shown with their initials. Leave a list empty to show 'to be announced'.",
+  "organisers": [
+    {
+      "name": "Deekshitha G",
+      "affiliation": "Indian Institute of Science",
+      "photo": "assets/img/people/deekshitha-g.jpg"
+    },
+    {
+      "name": "Saurabh Kumar",
+      "affiliation": "Indian Institute of Science",
+      "photo": "assets/img/people/saurabh-kumar.jpg"
+    },
+    {
+      "name": "Diptiman Mohanta",
+      "affiliation": "Indian Institute of Science",
+      "photo": "assets/img/people/diptiman-mohanta.jpg"
+    },
+    {
+      "name": "Savitha Murthy",
+      "affiliation": "Indian Institute of Science",
+      "photo": "assets/img/people/savitha-murthy.jpg"
+    },
+    {
+      "name": "Abhayjeet Singh",
+      "affiliation": "Indian Institute of Science",
+      "photo": "assets/img/people/abhayjeet-singh.jpg"
+    }
+  ],
   "committee": [
     {
       "name": "Kalika Bali",

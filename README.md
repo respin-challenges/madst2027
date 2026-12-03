@@ -1,6 +1,6 @@
 # MADST Challenge
 
-**Multilingual Any-Direction Speech Translation Challenge across Nine Indian Languages and English**, a challenge at [ASLI 2027](https://2027.ieeeasli.org/), the 2027 IEEE International Conference on Audio, Speech, and Language Intelligence (29 November – 4 December 2027, Singapore).
+**Multilingual Any-Direction Speech Translation Challenge across Nine Indian Languages and English**, a challenge proposed for [ASLI 2027](https://2027.ieeeasli.org/), the 2027 IEEE International Conference on Audio, Speech, and Language Intelligence (29 November – 4 December 2027, Singapore).
 
 **Website:** https://respin-challenges.github.io/madst2027/
 
@@ -22,9 +22,9 @@ Teams can choose either track, and one task or both.
 
 ## Data
 
-- About 20,500 original sentences in the nine Indian languages, each translated by people into the other eight and into English
+- About 20,500 original sentences composed in the nine Indian languages, each translated by people into the other eight and into English (non-Hindi originals via Hindi)
 - About 16,000 training, 1,800 development and 2,700 test sentence groups; no sentence or speaker appears in more than one split
-- 8,700 groups (4,200 training, 1,800 development, 2,700 test) recorded in all ten languages: 90,000 read-speech utterances from 300 speakers (30 per language, balanced by gender); the remaining groups will be recorded and released later
+- Every group recorded in all ten languages: over 200,000 read-speech utterances from about 700 speakers (about 70 per language, balanced by gender)
 - Development and test sentences have human reference text and speech in every direction
 
 ## Links

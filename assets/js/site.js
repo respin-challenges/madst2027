@@ -464,8 +464,11 @@
   // Direction matrix
   // ------------------------------------------------------------------
   function directionText(src, tgt) {
+    // Scored test sentences: the 300 originals of the source and the 300 of the
+    // target language; English has no originals, so its directions have 300.
+    var scored = (src.code === 'en' || tgt.code === 'en') ? 300 : 600;
     return '<strong>' + esc(src.en) + ' to ' + esc(tgt.en) + '</strong> (' + src.code + '–' + tgt.code + '): ' + fmtInt(DEV_PER_DIRECTION) + ' development and ' +
-      fmtInt(TEST_PER_DIRECTION) + ' test sentences, each with human reference text and human reference speech.';
+      fmtInt(TEST_PER_DIRECTION) + ' test sentences, each with human reference text and human reference speech. ' + fmtInt(scored) + ' of the test sentences are scored.';
   }
 
   function buildMatrix(opts) {
@@ -594,8 +597,7 @@
   function renderLeaderboard(el, lb, site, tl) {
     var byId = {};
     tl.events.forEach(function (e) { byId[e.id] = e; });
-    var res = byId.results;
-    var when = res && res.date ? dayText(res.date) + (res.status !== 'confirmed' ? ' (tentative)' : '') : 'a date to be announced';
+    function when(ev) { return ev && ev.date ? dayText(ev.date) + (ev.status !== 'confirmed' ? ' (tentative)' : '') : 'a date to be announced'; }
     var html = (lb.note ? '<div class="callout">' + rich(lb.note) + '</div>' : '');
     html += lb.boards.map(function (b) {
       var entries = (lb.published ? b.entries : []) || [];
@@ -603,7 +605,7 @@
         '<p class="board-meta">' + esc(b.track) + '. Primary metric: ' + esc(b.primary) + (b.aggregation ? ', ' + esc(b.aggregation) : '') + '.' +
         (b.secondary && b.secondary.length ? ' Also reported: ' + esc(b.secondary.join(', ')) + '.' : '') + '</p>';
       if (!entries.length) {
-        return head + '<div class="state"><strong>No results yet.</strong><p>Results announcement: ' + esc(when) + '.</p></div></div>';
+        return head + '<div class="state"><strong>No results yet.</strong><p>Live leaderboard: from ' + esc(when(byId['server-opens'])) + '. Official results: ' + esc(when(byId.results)) + '.</p></div></div>';
       }
       var sec = b.secondary || [];
       var rows = entries.map(function (e) {

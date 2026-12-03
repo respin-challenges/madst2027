@@ -39,8 +39,8 @@
       ],
       "entries": [],
       "directions": {},
-      "aggregation": null,
-      "_NEED_THESE_DETAILS": "How ASR-chrF++ is aggregated over directions, whether MOS or human evaluation affects ranking.",
+      "aggregation": "averaged over all directions",
+      "_NEED_THESE_DETAILS": "Whether MOS or human evaluation affects ranking.",
       "directionsLabel": null
     },
     {
@@ -53,8 +53,8 @@
       ],
       "entries": [],
       "directions": {},
-      "aggregation": null,
-      "_NEED_THESE_DETAILS": "How ASR-chrF++ is aggregated over directions, whether MOS or human evaluation affects ranking.",
+      "aggregation": "averaged over all directions",
+      "_NEED_THESE_DETAILS": "Whether MOS or human evaluation affects ranking.",
       "directionsLabel": null
     }
   ],

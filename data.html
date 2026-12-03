@@ -12,7 +12,7 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Latin:wdth,wght@75..125,400..700&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400..600;1,8..60,400&amp;display=swap">
   <!-- Indic-script fonts are added here automatically when SHOW_NATIVE is true in assets/js/site.js -->
   <link rel="stylesheet" href="assets/css/site.css?v=7af36606">
-  <script src="assets/js/site.js?v=436fa0ce" defer></script>
+  <script src="assets/js/site.js?v=112efbec" defer></script>
   <!-- /layout:head -->
 </head>
 <body>
@@ -33,7 +33,7 @@
     <div class="wrap header-inner">
       <a class="brand" href="index.html">
         <span class="brand-name">MADST</span>
-        <span class="brand-host">Challenge at ASLI 2027</span>
+        <span class="brand-host">Challenge proposed for ASLI 2027</span>
       </a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
       <nav id="site-nav" class="site-nav" aria-label="Main">
@@ -59,7 +59,7 @@
     <div class="page-head">
       <div class="wrap">
         <h1>Data</h1>
-        <p class="lede">New sentences composed in nine Indian languages, each translated by people into the other eight and into English. 8,700 sentence groups are recorded in all ten languages, so every development and test sentence has human reference text and human reference speech in every language.</p>
+        <p class="lede">New sentences composed in nine Indian languages and translated by people into the other eight and into English. Every sentence group is recorded in all ten languages, so every sentence has human reference text and human reference speech in every language.</p>
       </div>
     </div>
 
@@ -75,14 +75,14 @@
             <dd>About 20,500 unique sentences, between 2,000 and 3,000 per Indian language, in standard dialects. English has no original sentences; all English text is translated</dd>
             <dt>Splits</dt>
             <dd>About 16,000 training, 1,800 development and 2,700 test sentence groups</dd>
-            <dt>Recorded groups</dt>
-            <dd>8,700 of the 20,544 groups, recorded in all ten languages: 4,200 training, 1,800 development and 2,700 test. The remaining groups will be recorded and released in the future</dd>
+            <dt>Recorded sentences</dt>
+            <dd>Every sentence group, in all ten languages</dd>
             <dt>Human translations</dt>
             <dd>About 185,000: every original sentence is translated into the other eight Indian languages and English</dd>
             <dt>Speakers</dt>
-            <dd>300, 30 per language, balanced by gender: 14 for training, 6 for development and 10 for test in each language</dd>
+            <dd>About 700, about 70 per language, balanced by gender: 10 for test, 6 for development and about 54 for training in each language</dd>
             <dt>Utterances</dt>
-            <dd>90,000 newly recorded read-speech utterances: 9,000 per language, 300 sentences per speaker</dd>
+            <dd>Over 200,000 newly recorded read-speech utterances: about 16,000 training, 1,800 development and 3,000 test utterances per language</dd>
             <!-- NEED THESE DETAILS: total hours of speech. Restore this row when confirmed:
             <dt>Hours of speech</dt>
             <dd>...</dd>
@@ -93,22 +93,24 @@
         <section>
           <h2 id="construction">How the data is built</h2>
           <ol class="prose">
-            <li><strong>Original sentences.</strong> Each of the nine Indian languages contributes between 2,000 and 3,000 original sentences in its standard dialect, about 20,500 in total. There are no original English sentences.</li>
-            <li><strong>Translation.</strong> People translate every original sentence into the other eight Indian languages and English. An original and its nine translations form a <strong>sentence group</strong>: the same sentence in all ten languages.</li>
-            <li><strong>Splitting.</strong> Groups are divided into training, development and test sets. A group always stays in one split, so no sentence, in any language, appears in both training and test data. No speaker appears in more than one split.</li>
-            <li><strong>Recording.</strong> Each sentence group is a 10-way parallel group: the same sentence in all ten languages. Of the 20,544 groups, 8,700 are recorded in every language and released for this challenge: 4,200 for training, 1,800 for development and 2,700 for test. Each language has 30 speakers, balanced by gender, who read 300 sentences each. In the test set, 300 sentences per language are read twice, by one male and one female speaker; for each Indian language these are the 300 test sentences originally composed in it. Each language therefore has 9,000 recordings: 4,200 training, 1,800 development and 3,000 test. The remaining groups will also be recorded and released as open data in the future.</li>
+            <li><strong>Original sentences.</strong> Native speakers composed between 2,000 and 3,000 sentences in each of the nine Indian languages, in its standard dialect: about 20,500 in total. There are no original English sentences.</li>
+            <li><strong>Translation.</strong> Hindi originals were translated directly into the other eight Indian languages and English. Originals in the other eight languages were first translated into Hindi, and then from Hindi into the other seven Indian languages and English. An original and its nine translations form a <strong>sentence group</strong>: the same sentence in all ten languages.</li>
+            <li><strong>Splitting.</strong> From each original language, 300 groups go to the test set and 200 to the development set: 2,700 test and 1,800 development groups. The remaining groups, about 16,000, are for training. A group always stays in one split, so no sentence, in any language, appears in both training and test data. No speaker appears in more than one split.</li>
+            <li><strong>Recording.</strong> Every sentence group is recorded in all ten languages: over 200,000 read utterances. Each language has 10 test, 6 development and about 54 training speakers, balanced by gender. Each Indian language&rsquo;s 300 test originals are read twice, by a female and a male speaker, and so are 300 English test sentences, giving 3,000 test recordings per language.
+              <!-- NEED THESE DETAILS: which 300 English test sentences are read twice (English has no originals). -->
+            </li>
           </ol>
         </section>
 
         <section>
           <h2 id="sentences">Sentences by language</h2>
           <div class="prose">
-            <p>This table shows how many sentences were originally composed in each language. Native speakers composed sentences in each of the nine Indian languages, rather than translating everything from one pivot language such as English or Hindi. Translating from a single pivot can lose words that several Indian languages share. Composing in every language makes the data more diverse and captures more of each language&rsquo;s linguistic characteristics. It also allows analysis of how the source language affects translation.</p>
+            <p>This table shows how many sentences were originally composed in each language. Composing sentences in all nine Indian languages, by native speakers, captures traits that a single source language would miss and makes the data more diverse. It also allows analysis of how the original language of a sentence affects translation.</p>
             <p>Rows give the original language and columns the language of the text. The shaded diagonal counts the originals; every other cell counts their human translations. English has no original sentences, so it has a column but no row.</p>
           </div>
           <div class="table-scroll" tabindex="0" role="region" aria-label="Sentences by original language and text language">
             <table class="data matrix-table">
-              <caption>Number of sentences in all 20,544 sentence groups, by original language (rows) and text language (columns). Row total: the originals plus their nine translations. Column total: all sentences in that language.</caption>
+              <caption>Number of sentences in all 20,543 sentence groups, by original language (rows) and text language (columns). Row total: the originals plus their nine translations. Column total: all sentences in that language.</caption>
               <thead>
                 <tr><th scope="col">Original language</th><th scope="col" class="n">Bengali</th><th scope="col" class="n">Bhojpuri</th><th scope="col" class="n">Chhattisgarhi</th><th scope="col" class="n">Hindi</th><th scope="col" class="n">Kannada</th><th scope="col" class="n">Magahi</th><th scope="col" class="n">Maithili</th><th scope="col" class="n">Marathi</th><th scope="col" class="n">Telugu</th><th scope="col" class="n">English</th><th scope="col" class="n total">Total</th></tr>
               </thead>
@@ -121,10 +123,10 @@
                 <tr><th scope="row">Magahi</th><td class="n">2,002</td><td class="n">2,002</td><td class="n">2,002</td><td class="n">2,002</td><td class="n">2,002</td><td class="n is-orig">2,002</td><td class="n">2,002</td><td class="n">2,002</td><td class="n">2,002</td><td class="n">2,002</td><td class="n total">20,020</td></tr>
                 <tr><th scope="row">Maithili</th><td class="n">2,035</td><td class="n">2,035</td><td class="n">2,035</td><td class="n">2,035</td><td class="n">2,035</td><td class="n">2,035</td><td class="n is-orig">2,035</td><td class="n">2,035</td><td class="n">2,035</td><td class="n">2,035</td><td class="n total">20,350</td></tr>
                 <tr><th scope="row">Marathi</th><td class="n">2,001</td><td class="n">2,001</td><td class="n">2,001</td><td class="n">2,001</td><td class="n">2,001</td><td class="n">2,001</td><td class="n">2,001</td><td class="n is-orig">2,001</td><td class="n">2,001</td><td class="n">2,001</td><td class="n total">20,010</td></tr>
-                <tr><th scope="row">Telugu</th><td class="n">2,001</td><td class="n">2,001</td><td class="n">2,001</td><td class="n">2,001</td><td class="n">2,001</td><td class="n">2,001</td><td class="n">2,001</td><td class="n">2,001</td><td class="n is-orig">2,001</td><td class="n">2,001</td><td class="n total">20,010</td></tr>
+                <tr><th scope="row">Telugu</th><td class="n">2,000</td><td class="n">2,000</td><td class="n">2,000</td><td class="n">2,000</td><td class="n">2,000</td><td class="n">2,000</td><td class="n">2,000</td><td class="n">2,000</td><td class="n is-orig">2,000</td><td class="n">2,000</td><td class="n total">20,000</td></tr>
               </tbody>
               <tfoot>
-                <tr><th scope="row">Total</th><td class="n">20,544</td><td class="n">20,544</td><td class="n">20,544</td><td class="n">20,544</td><td class="n">20,544</td><td class="n">20,544</td><td class="n">20,544</td><td class="n">20,544</td><td class="n">20,544</td><td class="n">20,544</td><td class="n total">205,440</td></tr>
+                <tr><th scope="row">Total</th><td class="n">20,543</td><td class="n">20,543</td><td class="n">20,543</td><td class="n">20,543</td><td class="n">20,543</td><td class="n">20,543</td><td class="n">20,543</td><td class="n">20,543</td><td class="n">20,543</td><td class="n">20,543</td><td class="n total">205,430</td></tr>
               </tfoot>
             </table>
           </div>
@@ -138,9 +140,9 @@
                 <tr><th scope="col">Split</th><th scope="col">Sentence groups</th><th scope="col">Speakers per language</th><th scope="col">Speech</th><th scope="col">References</th></tr>
               </thead>
               <tbody>
-                <tr><th scope="row">Training</th><td>About 16,000 as text; 4,200 recorded</td><td class="num">14</td><td>4,200 utterances per language; the same 4,200 groups in all ten languages</td><td>Released with references</td></tr>
+                <tr><th scope="row">Training</th><td>About 16,000</td><td class="num">About 54</td><td>About 16,000 utterances per language; every group recorded in all ten languages</td><td>Released with references</td></tr>
                 <tr><th scope="row">Development</th><td>1,800 (200 per original language)</td><td class="num">6</td><td>1,800 utterances per language; every group recorded in all ten languages</td><td>Released with reference text and speech</td></tr>
-                <tr><th scope="row">Test</th><td>2,700 (300 per original language)</td><td class="num">10</td><td>3,000 utterances per language; every group recorded in all ten languages, 300 of them by two speakers</td><td>Audio only; references withheld</td></tr>
+                <tr><th scope="row">Test</th><td>2,700 (300 per original language)</td><td class="num">10</td><td>3,000 utterances per language; every group recorded in all ten languages, 300 of them by two speakers</td><td>Audio only; references released after the results</td></tr>
               </tbody>
             </table>
           </div>
@@ -150,8 +152,8 @@
             <p>Take any direction, for example Bhojpuri to Kannada:</p>
             <ul>
               <li><strong>Development:</strong> 1,800 sentences, each with human reference text and human reference speech.</li>
-              <li><strong>Test:</strong> 2,700 sentences, with references withheld until the challenge ends.</li>
-              <li><strong>Training:</strong> parallel text for about 16,000 groups, and 4,200 real speech-to-speech pairs, because the same 4,200 training groups are recorded in all ten languages.</li>
+              <li><strong>Test:</strong> 2,700 sentences, of which 600 are scored: the 300 originally composed in the source language and the 300 originally composed in the target language. Directions into or out of English have 300 scored sentences. All 2,700 are released for analysis, with references after the results are announced. See <a href="evaluation.html#scored">scored test sentences</a>.</li>
+              <li><strong>Training:</strong> about 16,000 sentence pairs, each with human text and real speech on both sides.</li>
             </ul>
           </div>
         </section>
@@ -160,7 +162,7 @@
           <h2 id="release">Release schedule</h2>
           <div data-render="timeline" data-ids="challenge-opens,test-audio" aria-busy="true">
             <p class="loading">Loading dates.</p>
-            <noscript><p class="small">Training and development data: 1 February 2027. Test audio: 3 May 2027 (tentative).</p></noscript>
+            <noscript><p class="small">Training and development data: 1 February 2027. Test audio: 15 March 2027 (tentative).</p></noscript>
           </div>
         </section>
 
@@ -207,7 +209,7 @@
       <div>
         <p class="footer-name">MADST Challenge</p>
         <p>Multilingual any-direction speech translation across nine Indian languages and English.</p>
-        <p>A challenge at <a href="https://2027.ieeeasli.org/">ASLI 2027</a>, 29 November – 4 December 2027, Singapore.</p>
+        <p>A challenge proposed for <a href="https://2027.ieeeasli.org/">ASLI 2027</a>, 29 November – 4 December 2027, Singapore.</p>
       </div>
       <div>
         <h2>Contact</h2>
@@ -234,7 +236,7 @@
       </div>
     </div>
     <div class="wrap footer-base">
-      <span>Last updated <span data-last-updated>29 November 2026</span></span>
+      <span>Last updated <span data-last-updated>4 December 2026</span></span>
       <span>Paper deadlines are 23:59 Anywhere on Earth (AoE), as set by ASLI 2027.</span>
     </div>
   </footer>

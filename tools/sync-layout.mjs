@@ -112,7 +112,7 @@ function header(current) {
     <div class="wrap header-inner">
       <a class="brand" href="index.html"${current === 'index.html' ? ' aria-current="page"' : ''}>
         <span class="brand-name">${esc(site.shortName)}</span>
-        <span class="brand-host">Challenge at ${esc(site.host.name)}</span>
+        <span class="brand-host">Challenge proposed for ${esc(site.host.name)}</span>
       </a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
       <nav id="site-nav" class="site-nav" aria-label="Main">
@@ -134,7 +134,7 @@ function footer() {
       <div>
         <p class="footer-name">${esc(site.name)}</p>
         <p>Multilingual any-direction speech translation across nine Indian languages and English.</p>
-        <p>A challenge at <a href="${esc(site.host.url)}">${esc(site.host.name)}</a>, ${esc(site.host.dates)}, ${esc(site.host.city)}.</p>
+        <p>A challenge proposed for <a href="${esc(site.host.url)}">${esc(site.host.name)}</a>, ${esc(site.host.dates)}, ${esc(site.host.city)}.</p>
       </div>
       <div>
         <h2>Contact</h2>
